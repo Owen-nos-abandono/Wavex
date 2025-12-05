@@ -1,0 +1,67 @@
+<div class="detalle-producto">
+  <!-- Navbar -->
+  <div class="header">
+    <!-- Menú hamburguesa -->
+    <button pButton icon="pi pi-bars" class="menu-icon p-button-rounded p-button-text"></button>
+
+    <!-- Logo -->
+    <img class="logo" src="/Wavex.png" alt="Logo" />
+
+    <!-- Carrito -->
+    <button pButton icon="pi pi-shopping-cart" class="cart-icon p-button-rounded p-button-text"></button>
+  </div>
+
+  <div class="line-divider"></div>
+
+  <!-- Galería de productos -->
+  <div class="product-gallery">
+    <img class="gallery-item" src="/Audifonos-Sony-WH-CH510-NEGR_1.jpg" alt="Producto 1" />
+    <img class="gallery-item" src="/Audifonos-Sony-WH-CH510-NEGR_1.jpg" alt="Producto 2" />
+    <img class="gallery-item" src="/Audifonos-Sony-WH-CH510-NEGR_1.jpg" alt="Producto 3" />
+    <img class="gallery-item" src="/Audifonos-Sony-WH-CH510-NEGR_1.jpg" alt="Producto 4" />
+  </div>
+
+  <!-- Sección principal del producto -->
+  <div class="product-main">
+    <div class="product-info">
+      <h1 class="product-title">Audífonos Sony</h1>
+      <div class="price-main">$1499.00</div>
+
+      <div class="line-divider-sm"></div>
+
+      <h2 class="product-subtitle">Audífonos Sony Over-Ear</h2>
+      <div class="price-secondary">$999.00</div>
+
+      <img class="product-image-main" src="/Audifonos-Sony-WH-CH510-NEGR_1.jpg" alt="Audifonos Sony" />
+
+      <!-- Control de cantidad -->
+      <div class="quantity-control">
+        <label class="quantity-label">Cantidad:</label>
+        <div class="quantity-buttons">
+          <button 
+            class="quantity-btn minus" 
+            (click)="decrementarCantidad()"
+            [disabled]="cantidad <= 1">
+            -
+          </button>
+          <span class="quantity-value">{{ cantidad }}</span>
+          <button 
+            class="quantity-btn plus" 
+            (click)="incrementarCantidad()">
+            +
+          </button>
+        </div>
+      </div>
+
+      <!-- Botón agregar al carrito -->
+      <div class="add-to-cart-container">
+        <button 
+          pButton 
+          class="p-button-rounded add-to-cart-btn"
+          (click)="agregarAlCarrito()">
+          Agregar al Carrito
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

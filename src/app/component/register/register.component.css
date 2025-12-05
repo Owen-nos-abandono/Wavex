@@ -1,0 +1,173 @@
+/* Fuente global Roboto */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+* {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fondo con imagen desde carpeta public */
+.register-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-image: url('/register.jpg'); /* ✅ igual que en login */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+
+/* Capa semitransparente */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.45);
+  z-index: 0;
+}
+
+/* Tarjeta del formulario */
+.register-card {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  padding: 2rem;
+  border-radius: 1rem;
+background-color: rgba(255, 255, 255, 0.7);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(6px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.register-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Logos */
+.logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.logo,
+.logo-secondary {
+  width: 60px;
+  height: auto;
+}
+
+/* Título */
+.title {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: #000;
+  font-weight: 700;
+}
+
+/* Campos del formulario */
+.form-group {
+  text-align: left;
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #222;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+.p-inputtext {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+input:focus,
+.p-inputtext:focus {
+  border-color: #000;
+  box-shadow: none;
+}
+
+/* P-Password */
+.p-password input {
+  border: 1px solid #ccc !important;
+  outline: none !important;
+}
+
+.p-password input:focus {
+  border-color: #000 !important;
+  box-shadow: none !important;
+}
+
+/* Botón negro */
+button,
+.p-button,
+.p-button.p-button-success {
+  background-color: #000 !important;
+  color: #fff !important;
+  font-weight: 600;
+  border: none !important;
+  border-radius: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  cursor: pointer;
+  outline: none !important;
+  box-shadow: none !important;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover,
+.p-button:hover {
+  background-color: #222 !important;
+  transform: translateY(-2px);
+}
+
+/* Eliminar pseudo-elemento que genera la línea negra */
+.p-button::after {
+  display: none !important;
+}
+
+/* Texto inferior */
+.login-text {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #000;
+}
+
+.login-text a {
+  color: #000;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login-text a:hover {
+  text-decoration: underline;
+}
+
+/* Responsividad */
+@media (max-width: 480px) {
+  .register-card {
+    padding: 1.5rem;
+  }
+
+  .title {
+    font-size: 1.5rem;
+  }
+}

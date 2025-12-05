@@ -1,0 +1,49 @@
+<div class="login-container" style="background-image: url('/iniciosesion.jpg');">
+  <!-- Capa oscura sobre la imagen de fondo -->
+  <div class="overlay"></div>
+
+  <p-card class="login-card">
+    <div class="logo-container">
+      <img src="/Wavex.png" alt="Logo principal" class="logo" />
+    </div>
+
+    <h2 class="title">Iniciar Sesión</h2>
+
+    <div class="form-group">
+      <label for="email">Correo electrónico</label>
+      <input
+        id="email"
+        type="email"
+        pInputText
+        [(ngModel)]="email"
+        placeholder="Ingresa tu correo"
+      />
+    </div>
+
+    <div class="form-group">
+      <label for="password">Contraseña</label>
+      <p-password
+        id="password"
+        [(ngModel)]="password"
+        placeholder="Ingresa tu contraseña"
+        [feedback]="false"
+        toggleMask="true"
+      ></p-password>
+    </div>
+
+    <button
+      pButton
+      type="button"
+      label="Iniciar Sesión"
+      class="p-button-rounded p-button-primary w-full mt-3"
+      (click)="login()"
+    ></button>
+
+    <p-divider></p-divider>
+
+    <div class="register-text">
+      <span>¿No tienes una cuenta?</span>
+      <a (click)="goToRegister()">Haz clic aquí</a>
+    </div>
+  </p-card>
+</div>

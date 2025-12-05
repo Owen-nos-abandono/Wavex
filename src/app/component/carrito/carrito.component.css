@@ -1,0 +1,112 @@
+.carrito-container {
+  min-height: 100vh;
+  background-color: #f9fafc;
+  font-family: 'Poppins', sans-serif;
+  color: #000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+}
+
+.header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.titulo {
+  font-size: 1.8rem;
+  margin: 0;
+}
+
+.contenido {
+  width: 100%;
+  max-width: 800px;
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.producto-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.imagen-producto {
+  width: 120px;
+  border-radius: 12px;
+}
+
+.detalle {
+  flex: 1;
+}
+
+.detalle h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #000;
+}
+
+.modelo {
+  margin: 0.2rem 0 0.5rem 0;
+  color: #555;
+}
+
+.cantidad-control {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.precio {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.precio-normal {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.precio-oferta {
+  font-weight: bold;
+  color: #000;
+}
+
+.resumen-compra {
+  padding: 1.5rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.detalle-resumen p {
+  display: flex;
+  justify-content: space-between;
+  margin: 0.3rem 0;
+}
+
+.total {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .producto-card {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .detalle {
+    text-align: center;
+  }
+}

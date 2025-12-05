@@ -1,0 +1,41 @@
+<div class="carrito-container">
+  <header class="header">
+    <button pButton icon="pi pi-bars" class="p-button-rounded p-button-text"></button>
+    <h1 class="titulo">Carrito de compras</h1>
+    <button pButton icon="pi pi-shopping-cart" class="p-button-rounded p-button-text"></button>
+  </header>
+
+  <main class="contenido">
+    <section *ngFor="let item of carrito" class="producto-card p-card">
+      <img [src]="item.imagen" [alt]="item.nombre" class="imagen-producto" />
+      <div class="detalle">
+        <h2>{{ item.nombre }}</h2>
+        <p class="modelo">{{ item.modelo }}</p>
+
+        <div class="cantidad-control">
+          <button pButton icon="pi pi-minus" class="p-button-rounded p-button-text" (click)="disminuirCantidad(item)"></button>
+          <span>{{ item.cantidad }}</span>
+          <button pButton icon="pi pi-plus" class="p-button-rounded p-button-text" (click)="aumentarCantidad(item)"></button>
+        </div>
+
+        <div class="precio">
+          <span class="precio-oferta">${{ item.precioOferta | number: '1.0-0' }}</span>
+          <span class="precio-normal">${{ item.precioNormal | number: '1.0-0' }}</span>
+        </div>
+
+        <button pButton icon="pi pi-trash" class="p-button-rounded p-button-danger p-button-text" (click)="eliminarProducto(item)"></button>
+      </div>
+    </section>
+
+    <section class="resumen-compra p-card">
+      <h2>Resumen de compra</h2>
+      <div class="detalle-resumen">
+        <p><span>Subtotal:</span> ${{ calcularSubtotal() | number:'1.0-0' }}</p>
+        <p><span>Costos de importación:</span> ${{ calcularCostosImportacion() | number:'1.0-0' }}</p>
+        <p class="total"><span>Total:</span> ${{ calcularTotal() | number:'1.0-0' }}</p>
+      </div>
+
+      <button pButton label="Continuar con la Compra" class="p-button-rounded p-button-success w-full" (click)="continuarCompra()"></button>
+    </section>
+  </main>
+</div>

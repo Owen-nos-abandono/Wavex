@@ -1,0 +1,48 @@
+<div class="home-container">
+  <div class="overlay"></div>
+
+  <!-- Navbar -->
+  <header class="home-header">
+    <button pButton icon="pi pi-bars" class="p-button-rounded p-button-text menu-icon"></button>
+    <img src="/Wavex.png" alt="Logo" class="logo"/>
+    <span class="ml-auto"></span>
+  </header>
+
+  <!-- Hero carousel -->
+  <p-carousel [value]="heroItems" [numVisible]="1" [circular]="true" [autoplayInterval]="3000">
+    <ng-template pTemplate="item" let-item>
+      <div class="hero-card">
+        <img [src]="item.image" alt="{{item.title}}" class="hero-image"/>
+        <div class="hero-text">
+          <h2>{{ item.title }}</h2>
+          <p-button
+            label="Ver promociones"
+            icon="pi pi-arrow-right"
+            (click)="goToPromotions()"
+            class="p-button-rounded p-button-warning"
+          ></p-button>
+        </div>
+      </div>
+    </ng-template>
+  </p-carousel>
+
+  <!-- Productos -->
+  <section class="products-section">
+    <h3 class="section-title">Artículos</h3>
+    <div class="products-grid">
+      <p-card *ngFor="let product of products" class="product-card">
+        <img [src]="product.image" alt="{{product.name}}" class="product-image"/>
+        <div class="product-info">
+          <h4>{{ product.name }}</h4>
+          <p class="price">${{ product.price.toFixed(2) }}</p>
+          <p-button
+            icon="pi pi-shopping-cart"
+            label="Agregar"
+            class="p-button-sm p-button-rounded p-button-success"
+            (click)="addToCart(product.name)"
+          ></p-button>
+        </div>
+      </p-card>
+    </div>
+  </section>
+</div>

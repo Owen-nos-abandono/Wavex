@@ -1,0 +1,102 @@
+/* Fuente Roboto */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+* {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.home-container {
+  position: relative;
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+/* Overlay semitransparente */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0,0,0,0.15);
+  z-index: 0;
+}
+
+/* Navbar */
+.home-header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  background: transparent;
+  z-index: 2;
+}
+
+.menu-icon {
+  width: 40px;
+  height: 40px;
+}
+
+.logo {
+  width: 120px;
+  height: auto;
+  margin: 0 auto;
+}
+
+/* Hero carousel */
+.hero-card {
+  position: relative;
+  max-width: 600px;
+  margin: 2rem auto;
+  border-radius: 1rem;
+  overflow: hidden;
+  background-color: rgba(255,255,255,0.85);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.hero-image {
+  width: 100%;
+  height: 200px; /* más pequeña */
+  object-fit: cover;
+}
+
+.hero-text {
+  padding: 1rem;
+}
+
+/* Productos */
+.products-section {
+  margin: 2rem auto;
+  max-width: 1000px;
+}
+
+.products-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.product-card {
+  width: 200px;
+  background-color: rgba(255,255,255,0.9);
+  border-radius: 1rem;
+  text-align: center;
+  padding: 1rem;
+}
+
+.product-image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+/* Títulos y textos */
+.title, h2, h3, h4 {
+  color: #000;
+}
+
+p {
+  color: #222;
+}
